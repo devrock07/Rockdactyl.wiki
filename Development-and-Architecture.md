@@ -64,6 +64,6 @@ Review the database values in `.env.ci` before running the tests.
 Open an issue before large changes, use a focused branch, keep generated assets
 out of source commits, add regression coverage, and include desktop/mobile
 evidence for visual changes. Read the repository's
-[contribution guide](https://github.com/devrock07/Rock-Theme/blob/main/CONTRIBUTING.md),
-[governance model](https://github.com/devrock07/Rock-Theme/blob/main/GOVERNANCE.md),
-and [Code of Conduct](https://github.com/devrock07/Rock-Theme/blob/main/CODE_OF_CONDUCT.md).
+[contribution guide](https://github.com/devrock07/Rockdactyl/blob/main/.github/CONTRIBUTING.md),
+[governance model](https://github.com/devrock07/Rockdactyl/blob/main/docs/project/GOVERNANCE.md),
+and [Code of Conduct](https://github.com/devrock07/Rockdactyl/blob/main/.github/CODE_OF_CONDUCT.md).

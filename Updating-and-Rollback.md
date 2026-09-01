@@ -22,10 +22,10 @@ Download and review the current manager once, then run the update from that
 local copy:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/devrock07/Rock-Theme/main/install.sh \
-  -o /tmp/rock-theme-install.sh
-less /tmp/rock-theme-install.sh
-bash /tmp/rock-theme-install.sh update
+curl -fsSL https://raw.githubusercontent.com/devrock07/Rockdactyl/main/install.sh \
+  -o /tmp/rockdactyl-install.sh
+less /tmp/rockdactyl-install.sh
+bash /tmp/rockdactyl-install.sh update
 ```
 
 The manager creates an additional safety snapshot, verifies the release
@@ -35,7 +35,7 @@ panel to service.
 ## Restore the manager backup
 
 ```bash
-bash /tmp/rock-theme-install.sh restore
+bash /tmp/rockdactyl-install.sh restore
 ```
 
 The built-in restore action always restores

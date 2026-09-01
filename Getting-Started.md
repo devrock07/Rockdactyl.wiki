@@ -4,7 +4,7 @@
 
 Confirm that the panel itself works before applying the theme. Use the exact
 Pterodactyl base named in the release notes and the repository's
-[compatibility matrix](https://github.com/devrock07/Rock-Theme#compatibility).
+[compatibility information](https://github.com/devrock07/Rockdactyl/blob/main/docs/INSTALLATION.md).
 The supported PHP versions are listed there as well.
 
 You need:
@@ -36,6 +36,6 @@ Continue to [[Installation]] for commands.
 5. Check a desktop and mobile viewport.
 6. Visit `/status` if public status is enabled.
 
-The panel scheduler must continue running every minute. Rock Theme uses it to
+The panel scheduler must continue running every minute. Rockdactyl uses it to
 collect resource history every five minutes and prune samples older than seven
 days.

@@ -1,6 +1,6 @@
 # Operator Recipes
 
-These are safe starting points for common Rock Theme deployments. Apply values
+These are safe starting points for common Rockdactyl deployments. Apply values
 in **Admin → Settings**, save once, then verify in a private browser window and
 at a phone-sized viewport. Database-backed settings override matching `.env`
 fallbacks.
@@ -34,7 +34,7 @@ its filename.
 
 ## Crimson Red or Midnight Blue
 
-Rock Theme ships two complete presets. Crimson Red is the default warm theme;
+Rockdactyl ships two complete presets. Crimson Red is the default warm theme;
 Midnight Blue is the cooler operations theme.
 
 | Setting | Conservative production value                                 |

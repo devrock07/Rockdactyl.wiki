@@ -1,4 +1,4 @@
-**Rock Theme Wiki**
+**Rockdactyl Wiki**
 
 -   [[Home]]
 -   [[Getting Started]]
@@ -14,6 +14,6 @@
 
 ---
 
--   [Repository](https://github.com/devrock07/Rock-Theme)
--   [Latest release](https://github.com/devrock07/Rock-Theme/releases/latest)
+-   [Repository](https://github.com/devrock07/Rockdactyl)
+-   [Latest release](https://github.com/devrock07/Rockdactyl/releases/latest)
 -   [Roadmap](https://github.com/users/devrock07/projects/3)

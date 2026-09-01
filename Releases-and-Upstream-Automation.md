@@ -32,7 +32,7 @@ The scheduled workflow checks official `pterodactyl/panel` releases. When a new
 stable version is detected, it:
 
 1. Fetches the previous and new official Pterodactyl trees.
-2. Performs a three-tree merge with the current Rock Theme tree.
+2. Performs a three-tree merge with the current Rockdactyl tree.
 3. Preserves fork-owned release and documentation files.
 4. Updates compatibility and version metadata.
 5. Builds and tests the candidate in isolation.
@@ -51,6 +51,6 @@ an explicit stable tag for a controlled retry.
 
 ## Versioning
 
-Rock Theme uses semantic version tags. Patch releases cover compatible fixes
+Rockdactyl uses semantic version tags. Patch releases cover compatible fixes
 and verified upstream ports; minor releases add compatible features or settings;
 major releases may change deployment or compatibility expectations.

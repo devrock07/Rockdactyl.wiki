@@ -1,17 +1,20 @@
-# Rock Theme Wiki
+# Rockdactyl Wiki
 
-Rock Theme is a responsive Crimson Red and Midnight Blue interface for
+Rockdactyl is a responsive Crimson Red and Midnight Blue interface for
 [Pterodactyl Panel](https://pterodactyl.io). This Wiki is the operational
 handbook for panel owners, administrators, contributors, and support requests.
 
+Rockdactyl was previously published as **Rock Theme**. Existing technical
+identifiers remain compatible.
+
 | Component                 | Current support                                                                             |
 | ------------------------- | ------------------------------------------------------------------------------------------- |
-| Rock Theme                | `v2.1.0` ([latest stable release](https://github.com/devrock07/Rock-Theme/releases/latest)) |
-| Pterodactyl Panel         | `v1.15.1` ([compatibility matrix](https://github.com/devrock07/Rock-Theme#compatibility))   |
+| Rockdactyl                | `v2.1.0` ([latest stable release](https://github.com/devrock07/Rockdactyl/releases/latest)) |
+| Pterodactyl Panel         | `v1.15.1` ([compatibility information](https://github.com/devrock07/Rockdactyl/blob/main/docs/INSTALLATION.md))   |
 | PHP                       | `8.2` or `8.3`                                                                              |
 | Node.js for source builds | `22` or newer                                                                               |
 
-> Rock Theme replaces panel application files. Back up the panel files,
+> Rockdactyl replaces panel application files. Back up the panel files,
 > database, and `.env` before installation or updates. Test production changes
 > in staging whenever possible.
 
@@ -38,11 +41,11 @@ handbook for panel owners, administrators, contributors, and support requests.
 
 ## Useful links
 
--   [Repository](https://github.com/devrock07/Rock-Theme)
--   [Latest release](https://github.com/devrock07/Rock-Theme/releases/latest)
--   [Issue tracker](https://github.com/devrock07/Rock-Theme/issues)
+-   [Repository](https://github.com/devrock07/Rockdactyl)
+-   [Latest release](https://github.com/devrock07/Rockdactyl/releases/latest)
+-   [Issue tracker](https://github.com/devrock07/Rockdactyl/issues)
 -   [Roadmap](https://github.com/users/devrock07/projects/3)
 -   [Pterodactyl documentation](https://pterodactyl.io)
 
-Rock Theme is a community project and is not affiliated with Pterodactyl,
+Rockdactyl is a community project and is not affiliated with Pterodactyl,
 Nookure, or React Bits.

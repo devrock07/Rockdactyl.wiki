@@ -5,10 +5,10 @@
 Download and review the manager before running it from a root shell:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/devrock07/Rock-Theme/main/install.sh \
-  -o /tmp/rock-theme-install.sh
-less /tmp/rock-theme-install.sh
-bash /tmp/rock-theme-install.sh install
+curl -fsSL https://raw.githubusercontent.com/devrock07/Rockdactyl/main/install.sh \
+  -o /tmp/rockdactyl-install.sh
+less /tmp/rockdactyl-install.sh
+bash /tmp/rockdactyl-install.sh install
 ```
 
 The manager can install, update, or restore its pre-theme backup. It verifies
@@ -18,8 +18,8 @@ online if a later stage fails.
 Direct commands are also supported:
 
 ```bash
-bash /tmp/rock-theme-install.sh update
-bash /tmp/rock-theme-install.sh restore
+bash /tmp/rockdactyl-install.sh update
+bash /tmp/rockdactyl-install.sh restore
 ```
 
 Use `--no-animation` for plain logs or `--verbose` for complete command output.
@@ -28,8 +28,8 @@ executes mutable remote code immediately and cannot be reviewed first.
 
 ## Manual release archive
 
-Rock Theme is a complete overlay for the exact Pterodactyl base named in its
-[compatibility matrix](https://github.com/devrock07/Rock-Theme#compatibility).
+Rockdactyl is a complete overlay for the exact Pterodactyl base named in its
+[compatibility information](https://github.com/devrock07/Rockdactyl/blob/main/docs/INSTALLATION.md).
 Do not extract it over a different Pterodactyl base version.
 
 Create backups first. Download and verify the release before entering
@@ -42,9 +42,9 @@ trap 'rm -rf -- "$rock_download_dir"' EXIT
 cd "$rock_download_dir"
 
 curl -fL -o panel.tar.gz \
-  https://github.com/devrock07/Rock-Theme/releases/latest/download/panel.tar.gz
+  https://github.com/devrock07/Rockdactyl/releases/latest/download/panel.tar.gz
 curl -fL -o panel.tar.gz.sha256 \
-  https://github.com/devrock07/Rock-Theme/releases/latest/download/panel.tar.gz.sha256
+  https://github.com/devrock07/Rockdactyl/releases/latest/download/panel.tar.gz.sha256
 sha256sum --check panel.tar.gz.sha256
 tar -tzf panel.tar.gz > archive-list.txt
 
@@ -96,8 +96,8 @@ ghcr.io/devrock07/rock-theme
 Use a version tag for production rather than `edge`. Existing Pterodactyl
 database, environment, storage, reverse-proxy, and Wings requirements still
 apply. See the
-[container documentation](https://github.com/devrock07/Rock-Theme/blob/main/.github/docker/README.md)
-for the image layout and the repository's Rock Theme Compose example.
+[container documentation](https://github.com/devrock07/Rockdactyl/blob/main/.github/docker/README.md)
+for the image layout and the repository's Rockdactyl Compose example.
 
 ## Verify the result
 

@@ -28,7 +28,7 @@
 
 ## Visual system
 
-Rock Theme adapts Soft Aurora, Magic Bento, Fluid Glass, Profile Card,
+Rockdactyl adapts Soft Aurora, Magic Bento, Fluid Glass, Profile Card,
 spotlight, gradient, and motion ideas to the panel. Effects are layered behind
 content, constrained to their components, and reduced on touch devices or when
 reduced motion is requested.

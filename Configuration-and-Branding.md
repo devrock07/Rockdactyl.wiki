@@ -1,6 +1,6 @@
 # Configuration and Branding
 
-Most Rock Theme settings are managed from **Admin → Settings** and stored in
+Most Rockdactyl settings are managed from **Admin → Settings** and stored in
 the database. Environment variables provide defaults for fresh installations.
 
 ## Branding
@@ -21,7 +21,7 @@ artwork you own or have permission to distribute.
 
 ## Theme Studio
 
-Rock Theme intentionally ships two complete presets:
+Rockdactyl intentionally ships two complete presets:
 
 - **Crimson Red** (`makima`) — the default warm crimson palette
 - **Midnight Blue** (`blue`) — a cool blue alternative with the same components and behavior
@@ -56,8 +56,8 @@ addresses, or personal information in a public announcement.
 ## Environment defaults
 
 The complete list is maintained in
-[BRANDING.md](https://github.com/devrock07/Rock-Theme/blob/main/BRANDING.md) and
-[.env.example](https://github.com/devrock07/Rock-Theme/blob/main/.env.example).
+[configuration reference](https://github.com/devrock07/Rockdactyl/blob/main/docs/CONFIGURATION.md) and
+[.env.example](https://github.com/devrock07/Rockdactyl/blob/main/.env.example).
 Database settings saved from the admin panel take precedence over those
 fallbacks.
 
